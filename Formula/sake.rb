@@ -5,21 +5,21 @@
 class Sake < Formula
   desc "sake is a CLI tool that enables you to run commands on servers via ssh"
   homepage "https://sakecli.com"
-  version "0.17.0"
+  version "0.18.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alajmo/sake/releases/download/v0.17.0/sake_0.17.0_darwin_amd64.tar.gz"
-      sha256 "2c0c171cd8550a8f9d1efa1fb3689f331ff9b9dbc4327acae0891d13dce658be"
+      url "https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_darwin_amd64.tar.gz"
+      sha256 "cb7065fd454e4b650d6043b1433d92ff8da08bb97d136969d11149cfdf193754"
 
       define_method(:install) do
         bin.install "sake"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alajmo/sake/releases/download/v0.17.0/sake_0.17.0_darwin_arm64.tar.gz"
-      sha256 "3a19d9ae8e01408334854eaebf4644d403de34710c8904296f8fadf9748c83b3"
+      url "https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_darwin_arm64.tar.gz"
+      sha256 "b9e6a8ffa813f324f9467dc662e511a631c7fdefe2707fba0c350dc18eee89de"
 
       define_method(:install) do
         bin.install "sake"
@@ -29,15 +29,15 @@ class Sake < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alajmo/sake/releases/download/v0.17.0/sake_0.17.0_linux_amd64.tar.gz"
-      sha256 "89317a325740381b4bbefcdb54a74fe08c7978adb3760a091670c00670800645"
+      url "https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_amd64.tar.gz"
+      sha256 "bc2fac46090f9106ad4740c425f6e623266bd9da076aacf008836886f19bf046"
       define_method(:install) do
         bin.install "sake"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alajmo/sake/releases/download/v0.17.0/sake_0.17.0_linux_arm64.tar.gz"
-      sha256 "cd97bc7a0d0cc34d21c339adb83c6223e18a941071990170926a3c263d465f56"
+      url "https://github.com/alajmo/sake/releases/download/v0.18.0/sake_0.18.0_linux_arm64.tar.gz"
+      sha256 "69d08e1e0e2290ea60cbad69aa66cbd946a94f85c480aa61a80fad7397f35897"
       define_method(:install) do
         bin.install "sake"
       end
